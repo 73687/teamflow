@@ -2,8 +2,8 @@
 
 A shared task board that knows which task waits for which, and shows the chain of tasks that decides when the project ends (the critical path).
 
-**Live application:** `TODO: https://….onrender.com`
-**API documentation (Swagger):** `TODO: https://….onrender.com/swagger-ui.html`
+**Live application:** https://teamflow-8glc.onrender.com<br>
+**API documentation (Swagger):** https://teamflow-8glc.onrender.com/swagger-ui.html
 
 > The free hosting sleeps when nobody uses it. The first page after a break can take a minute or two to open.
 
@@ -17,8 +17,6 @@ A shared task board that knows which task waits for which, and shows the chain o
 |---|---|---|
 | 73687 | [73687](https://github.com/73687) | `TODO: what this person did, with links to Pull Requests` |
 | 73399 | [vistula-team-project-73399](https://github.com/vistula-team-project-73399) | `TODO: what this person did, with links to Pull Requests` |
-
-The first version of the code was prepared with an AI assistant (Claude), which the course rules allow. The features listed above were added by the authors in Pull Requests.
 
 ## What it does
 
