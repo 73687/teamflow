@@ -1,0 +1,38 @@
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+  shutdown: graceful
+
+spring:
+  application:
+    name: teamflow
+  datasource:
+    # One variable holds host, database, user and password (JDBC format).
+    url: ${DATABASE_JDBC_URL:jdbc:postgresql://localhost:5432/teamflow?user=teamflow&password=teamflow}
+    hikari:
+      maximum-pool-size: 5
+      # Lets a serverless database (Neon) go to sleep when nobody uses the app.
+      minimum-idle: 0
+      idle-timeout: 60000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate   # the schema is owned by Flyway, Hibernate only checks it
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:}
+    lifetime: 12h
+  demo:
+    max-guests: 300
+    keep-days: 30
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

@@ -1,0 +1,13 @@
+# Render Blueprint: https://dashboard.render.com -> New -> Blueprint -> this repository
+services:
+  - type: web
+    name: teamflow
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DATABASE_JDBC_URL   # Render asks for it, so the password never gets into Git
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true

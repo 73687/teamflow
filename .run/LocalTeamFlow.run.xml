@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="LocalTeamFlow" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="pl.vistula.teamflow.LocalTeamFlow" />
+    <module name="teamflow" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
